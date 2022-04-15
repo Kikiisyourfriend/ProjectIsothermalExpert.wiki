@@ -1,4 +1,5 @@
-## Getting started (*Credit to the [Caged Mobs](https://www.curseforge.com/minecraft/mc-mods/caged-mobs) Curseforge Page*)
+## Getting started 
+(*Credit to the [Caged Mobs](https://www.curseforge.com/minecraft/mc-mods/caged-mobs) Curseforge Page*)
 
 First, you need to craft one from two types of mob cages: the normal one, which you need to harvest by hand, or the hopping mob cage, which stores its drops in the inventory below.
 
