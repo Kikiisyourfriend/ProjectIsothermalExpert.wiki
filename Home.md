@@ -5,5 +5,5 @@ You can find the modpack [here](https://www.curseforge.com/minecraft/modpacks/pr
 ___
 
 ### Quick Warnings
-- `/wandOops` does **NOT** exist. Be vigilant with your Construction Wands.
+- `/wandOops` does **NOT** exist. Be vigilant with your Construction Wands. There is an UNDO feature. JEI has all info.
 - Yes, we know there's uncraftable items shown on JEI. Ignore it. 
