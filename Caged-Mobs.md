@@ -3,7 +3,7 @@
 
 First, you need to craft one from two types of mob cages: the normal one, which you need to harvest by hand, or the hopping mob cage, which stores its drops in the inventory below.
 
-Then put inside an item which will help to set up the environment for the entity, so it can feel as at home … kinda, without being imprisoned of course. Some examples of environments would be:
+Then put inside an item which will help to set up the environment for the entity, so it can feel at home … kinda, without being imprisoned of course. Some examples of environments would be:
 
 - For farm animals or neutral mobs you need a hay block (or grass block for better yields)
 
