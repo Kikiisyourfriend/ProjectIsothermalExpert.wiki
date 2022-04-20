@@ -4,6 +4,10 @@
 You can find the modpack [here](https://www.curseforge.com/minecraft/modpacks/project-isothermal-expert).
 ___
 
-### Quick Warnings
+<details>
+<summary><b>Quick Warnings</b></summary>
+
 - `/wandOops` does **NOT** exist. Be vigilant with your Construction Wands. There is an UNDO feature. JEI has all info.
 - Yes, we know there's uncraftable items shown on JEI. Ignore it. 
+
+</details>

@@ -21,12 +21,8 @@ Then put inside an item which will help to set up the environment for the entity
 
 - Red Mushroom Block (or mycelium for better yields) for entities from the mushroom island!
 
- 
-
 After setting the environment you can finally put inside one of the supported entities. Craft one of the DNA Samplers and hit with it the entity you want to sample. Remember, some entities require stronger samplers!
 
 Wait until it grows and collect its drops!
-
- 
 
 You can also add upgrades to your cages. The cooking upgrade will automatically cook cookable drops for you, Lighting upgrade will collect drops that would normally require the entity to be hit by lightning and then killed (e.g. mob heads) and Arrow Upgrade will kill entities with arrows (e.g. used for killing Creepers to obtain music discs)
