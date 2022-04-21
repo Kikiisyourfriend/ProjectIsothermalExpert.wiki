@@ -1,4 +1,3 @@
-# Welcome to the `Project Isothermal: Expert` Modpack wiki!
 **Anything that isnt documented ingame, may be found here. Feel free to suggest things for this wiki in the `#🧠suggestions-for-project-isothermal` channel of [Kiki's Discord Server](https://discord.gg/mN2vMJ9YrS).**
 
 You can find the modpack [here](https://www.curseforge.com/minecraft/modpacks/project-isothermal-expert).
