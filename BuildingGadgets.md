@@ -1,5 +1,5 @@
 # Copy-Paste Gadget Templates
-
+> Follow [this](https://github.com/Direwolf20-MC/BuildingGadgets/wiki/Template-Manager) tutorial to understand how to use the templates below.
 <!-- VANILLA FURNACE - START -->
 <details>
 <summary>Vanilla Furnace</summary>
