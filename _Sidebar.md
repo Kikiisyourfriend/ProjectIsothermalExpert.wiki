@@ -28,7 +28,7 @@
                             </li>
                         <!--  -->
                             <li>
-                                <a>Compact Machines</a>
+                                <a href="https://github.com/Kikiisyourfriend/ProjectIsothermalExpert/wiki/%5BBuildingGadgets%5D---Compact-Machine-Templates">Compact Machines</a>
                             </li>
                         <!--  -->
                             <li>
