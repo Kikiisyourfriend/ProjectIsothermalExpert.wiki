@@ -7,7 +7,6 @@
    <li>WIP</li>
   </ul>
  </details>
-
  <details>
  <summary><a href="https://github.com/Kikiisyourfriend/ProjectIsothermalExpert/wiki/Caged-Mobs">Caged Mobs</a></summary>
   <ul>
