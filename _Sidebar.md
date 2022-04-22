@@ -36,7 +36,7 @@
                             </li>
                         <!--  -->
                             <li>
-                                <a>Miscellaneous</a>
+                                <a href="https://github.com/Kikiisyourfriend/ProjectIsothermalExpert/wiki/%5BBuildingGadgets%5D---Miscellaneous-Templates">Miscellaneous</a>
                             </li>
                         <!--  -->
                         </ul>
