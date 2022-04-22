@@ -32,7 +32,7 @@
                             </li>
                         <!--  -->
                             <li>
-                                <a>Spawn Eggs</a>
+                                <a href="https://github.com/Kikiisyourfriend/ProjectIsothermalExpert/wiki/%5BBuildingGadgets%5D---Spawn-Eggs-Templates">Spawn Eggs</a>
                             </li>
                         <!--  -->
                             <li>
